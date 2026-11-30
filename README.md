@@ -1,5 +1,12 @@
 # markdown-viewer
 
+> ## Archived
+>
+> This project is archived and no longer maintained. The repository is
+> read-only; nothing below will be corrected. There is no successor: it has
+> served its purpose. Released archives stay downloadable, and the Homebrew
+> formula `mdv` stays in the tap at its last version.
+
 A secure, single-binary Markdown viewer and file browser for local directories. Renders GFM, Mermaid diagrams, and syntax-highlighted code blocks.
 
 ## Features
