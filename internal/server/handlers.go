@@ -112,7 +112,7 @@ func (s *Server) MarkdownViewHandler(w http.ResponseWriter, r *http.Request) {
 	sanitizedOutput := policy.SanitizeBytes(output)
 
 	data := MarkdownData{
-		Title:   filepath.Base(fullPath),
+		Title: filepath.Base(fullPath),
 		// #nosec G203
 		Content: template.HTML(sanitizedOutput),
 	}
@@ -159,7 +159,7 @@ func (s *Server) ShutdownHandler(w http.ResponseWriter, r *http.Request) {
 
 	// Signal the main function to shut down
 	go func() {
-		ShutdownChannel <- struct{}{} 
+		ShutdownChannel <- struct{}{}
 	}()
 }
 

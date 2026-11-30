@@ -26,7 +26,7 @@ type Server struct {
 
 // NewServer creates a new Server instance.
 func NewServer(cfg config.Config) (*Server, error) {
-	
+
 	embeddedStaticFS, err := assets.GetStaticFS()
 	if err != nil {
 		return nil, fmt.Errorf("failed to get embedded static filesystem: %w", err)

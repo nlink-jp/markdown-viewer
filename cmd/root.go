@@ -26,7 +26,7 @@ var rootCmd = &cobra.Command{
 	Short: "mdv is a simple Markdown viewer with a built-in directory tree navigator.",
 	Long: `mdv is a lightweight, single-binary Markdown viewer that turns any directory of Markdown files into a browsable, elegant documentation site.
 
-It provides a 2-pane UI to navigate and render a directory of Markdown files.`, 
+It provides a 2-pane UI to navigate and render a directory of Markdown files.`,
 	PersistentPreRunE: func(cmd *cobra.Command, args []string) error {
 		// Load configuration
 		var err error
